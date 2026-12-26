@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: placement-prep-tracker
+  datasource:
+    url: jdbc:mysql://localhost:3306/placement_prep
+    username: root
+    password: 123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+jwt:
+      secret: placementprepsecretkeyplacementprepsecretkey123456
+      expiration: 86400000
